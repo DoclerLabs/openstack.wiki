@@ -5,7 +5,7 @@
   - http://ubuntu-cloud.archive.canonical.com/ubuntu/pool/main/p/pyopenssl/python-openssl_0.15.1-2build1~cloud0_all.deb
   - http://ubuntu-cloud.archive.canonical.com/ubuntu/pool/main/p/python-cryptography/python-cryptography_1.2.3-1~cloud0_amd64.deb
 
-- Magnum package misses the alembic stuff. The package itself is corrected in the cloud archive, however the package index is not. Workaround: after the installer bails out with an error during Magnum install, upgrade manually with the 3.1.1-1~cloud0_all versions from http://ubuntu-cloud.archive.canonical.com/ubuntu/pool/main/m/magnum/
+- ~~Magnum package misses the alembic stuff. The package itself is corrected in the cloud archive, however the package index is not. Workaround: after the installer bails out with an error during Magnum install, upgrade manually with the 3.1.1-1~cloud0_all versions from http://ubuntu-cloud.archive.canonical.com/ubuntu/pool/main/m/magnum/~~ The python-magnum package is fixed.
 
 - Neutron LBaaS v1 package is broken, so the default is now the LBaaS v2. Unfortunately, Ubuntu doesn't ship the Horizon dashboard for LBaaS v2.
 
