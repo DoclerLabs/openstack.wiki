@@ -1,3 +1,7 @@
+# Currently known issues with the Ocata release
+
+- The upgrade from Newton is not so smooth, so please read the Newton->Ocata section of the upgrade doc before doing it.
+
 # Currently known issues with the Newton release
 
 - ~~Horizon with python-openssl installed often throws SSLError: ('bad handshake SysCallError(0, None)), when the OpenStack endpoints are TLS secured. The workaround is to remove python-openssl, but this is required by other packages. To solve this issue, install Horizon to a separate machine (an lxd container can be a good cheap choice), and remove python-openssl after the installation finished. **Update:** downgrading python-cryptography and python-openssl to the version shipped with Mitaka seems to work.~~
