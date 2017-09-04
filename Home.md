@@ -1,3 +1,8 @@
+# Pike notes
+
+- The Pike release in Ubuntu comes with the new Luminous Ceph release, so first upgrade that. Make sure the sortbitwise flag is set in the Ceph cluster before upgrade! (ceph osd set sortbitwise). This will not migrate to bluestore!
+- The default user used by the installer has changed from 'ansible' to 'ubuntu'.
+
 # Currently known issues with the Ocata release
 
 - The upgrade from Newton is not so smooth, so please read the Newton->Ocata section of the upgrade doc before doing it.
