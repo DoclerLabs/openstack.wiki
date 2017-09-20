@@ -2,6 +2,7 @@
 
 - The Pike release in Ubuntu comes with the new Luminous Ceph release, so first upgrade that. Make sure the sortbitwise flag is set in the Ceph cluster before upgrade! (ceph osd set sortbitwise). This will not migrate to bluestore!
 - The default user used by the installer has changed from 'ansible' to 'ubuntu'.
+- Migrations fail probably because the image locking feature introduced in Qemu 2.10. https://bugs.launchpad.net/ubuntu/+source/nova/+bug/1718133
 
 # Currently known issues with the Ocata release
 
