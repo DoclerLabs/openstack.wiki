@@ -1,3 +1,8 @@
+# Queens notes
+
+- This is the last release which supports Ubuntu 16.04, and the first one which works on Ubuntu 18.04. This should be the transition release between 16.04 and 18.04, so it is recommended to use Bionic Beaver for new deployments.
+- The RabbitMQ upgrade requires a full cluster upgrade, so manual intervention is required after the rabbitmq_upgrade.yml fails.
+
 # Pike notes
 
 - The Pike release in Ubuntu comes with the new Luminous Ceph release, so first upgrade that. Make sure the sortbitwise flag is set in the Ceph cluster before upgrade! (ceph osd set sortbitwise). This will not migrate to bluestore!
