@@ -1,3 +1,7 @@
+# Stein notes
+
+- Placement API moved from Nova to a separate component. After the upgrade, it's still using the Nova part. Need to install the Placement, but don't activate it - disable Nova placement - Follow the [instructions](https://docs.openstack.org/placement/train/admin/upgrade-to-stein.html) to migrate the DB - enable Placment (this is a manual process currently)
+
 # Queens notes
 
 - This is the last release which supports Ubuntu 16.04, and the first one which works on Ubuntu 18.04. This should be the transition release between 16.04 and 18.04, so it is recommended to use Bionic Beaver for new deployments.
