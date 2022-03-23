@@ -1,5 +1,6 @@
 # Ussuri notes
-- The already obsoleted RamFilter and DiskFilter nova scheduler filters stop working in this release.
+- This is the last release which supports Ubuntu 18.04, and the first one which works on Ubuntu 20.04. This should be the transition release between 18.04 and 20.04, so it is recommended to use Focal Fossa for new deployments.
+- The already obsoleted RamFilter and DiskFilter nova scheduler filters stop working in this release. Change if nova_scheduler_default_filters was defined with these.
 - Cinder backup got a new inventory group: cinder_backup. Create it before upgrading.
 ```
 cinder_backup:
