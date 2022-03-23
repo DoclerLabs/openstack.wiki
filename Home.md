@@ -1,5 +1,5 @@
 # Ussuri notes
-- The already obsoleted RamFilter and DiskFilter nova scheduler filters stop working in this release
+- The already obsoleted RamFilter and DiskFilter nova scheduler filters stop working in this release.
 - Cinder backup got a new inventory group: cinder_backup. Create it before upgrading.
 ```
 cinder_backup:
