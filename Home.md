@@ -1,3 +1,11 @@
+# Ussuri notes
+- The already obsoleted RamFilter and DiskFilter nova scheduler filters stop working in this release
+- Cinder backup got a new inventory group: cinder_backup. Create it before upgrading.
+```
+cinder_backup:
+  inherit: controller
+```
+
 # Stein notes
 
 - Placement API moved from Nova to a separate component. After the upgrade, it's still using the Nova part. Need to install the Placement, but don't activate it - disable Nova placement - Follow the [instructions](https://docs.openstack.org/placement/train/admin/upgrade-to-stein.html) to migrate the DB - enable Placment (this is a manual process currently)
